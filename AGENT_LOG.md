@@ -5,6 +5,23 @@ credentials, or tokens.
 
 ---
 
+## 2026-11-27 - Emerging technology pathway
+
+**Changed.** `index.html` and `README.md`. Written on: mac · claude-code. Published at Micah's instruction.
+
+- Sixth pathway, "Emerging technology", linking the new `emerging-tech-hub` site; Practice
+  becomes 06. The last pathway card no longer spans both columns.
+- New `tech` catalog domain, filter and map node.
+- Moved `ai-systems-atlas`, `labs-on-silicon` and `raspberry-pi-generations` from `games`
+  to `tech`. Added `emerging-tech-hub`, `frontier-benchmark-atlas` and
+  `breach-breakout-atlas`.
+- Counts: 58 to 61 featured sites, 77 to 80 entries.
+- `emerging-tech-hub` went live first, so its links resolve. This also lists
+  `frontier-benchmark-atlas`, left open on 2026-10-21.
+- Not yet done: links to the new hub from the research, writing, conference and games hubs.
+
+---
+
 ## 2026-10-21 - Raspberry Pi Generations added to the catalog
 
 **Changed.** `index.html` and `README.md`. Written on: surface-arm · claude-code.

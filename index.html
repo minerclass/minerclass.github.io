@@ -12,7 +12,7 @@
 #mjm-ecosystem{
   --mjm-bg:#111318;--mjm-surface:#181b22;--mjm-surface-2:#20242d;--mjm-line:#343945;
   --mjm-ink:#f0eee8;--mjm-muted:#a8adb7;--mjm-gold:#f0bd45;--mjm-teal:#67b9aa;
-  --mjm-violet:#aaa1dc;--mjm-blue:#70aee7;--mjm-rust:#dc895e;--mjm-rose:#e5a1b0;--mjm-display:"Arial Black","Arial",sans-serif;
+  --mjm-violet:#aaa1dc;--mjm-blue:#70aee7;--mjm-rust:#dc895e;--mjm-rose:#e5a1b0;--mjm-green:#7fbf7a;--mjm-display:"Arial Black","Arial",sans-serif;
   --mjm-body:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   --mjm-mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
   color:var(--mjm-ink);background:var(--mjm-bg);font-family:var(--mjm-body);line-height:1.55;
@@ -50,7 +50,6 @@
 #mjm-ecosystem .mjm-section-head p{color:var(--mjm-muted);margin:0}
 #mjm-ecosystem .mjm-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 #mjm-ecosystem .mjm-path{min-height:275px;padding:30px;display:flex;flex-direction:column;text-decoration:none;position:relative;background:var(--mjm-bg);border:1px solid var(--mjm-line);transition:.25s ease}
-#mjm-ecosystem .mjm-path:last-child{grid-column:1/-1;min-height:220px}
 #mjm-ecosystem .mjm-path:hover{background:var(--mjm-surface-2);transform:translateY(-4px);box-shadow:0 12px 0 rgba(0,0,0,.18)}
 #mjm-ecosystem .mjm-path-number{font:700 .68rem/1 var(--mjm-mono);letter-spacing:.13em;text-transform:uppercase;color:var(--path-color);margin-bottom:auto}
 #mjm-ecosystem .mjm-path h3{font-family:var(--mjm-display);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.05;letter-spacing:-.05em;margin:44px 0 10px;max-width:13ch}
@@ -131,7 +130,6 @@
   #mjm-ecosystem .mjm-hero h1{font-size:clamp(2.65rem,12.5vw,3.45rem);overflow-wrap:anywhere}
   #mjm-ecosystem .mjm-section h2{font-size:clamp(1.9rem,10vw,2.35rem);overflow-wrap:anywhere}
   #mjm-ecosystem .mjm-paths,#mjm-ecosystem .mjm-projects{grid-template-columns:1fr}
-  #mjm-ecosystem .mjm-path:last-child{grid-column:auto;min-height:275px}
   #mjm-ecosystem .mjm-search{min-width:100%;margin-left:0}
   #mjm-ecosystem .mjm-home-links{grid-template-columns:1fr}
 
@@ -187,7 +185,7 @@
 #mjm-ecosystem .mjm-map-head p{margin:0;color:var(--mjm-muted);font-size:.92rem;max-width:60ch}
 #mjm-ecosystem .mjm-map-reset{border:1px solid var(--mjm-line);background:transparent;color:var(--mjm-muted);padding:7px 13px;cursor:pointer;font:700 .62rem/1 var(--mjm-mono);letter-spacing:.06em;text-transform:uppercase}
 #mjm-ecosystem .mjm-map-reset:hover{border-color:var(--mjm-gold);color:var(--mjm-ink)}
-#mjm-ecosystem .mjm-map-rail{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding:22px 0 4px}
+#mjm-ecosystem .mjm-map-rail{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;padding:22px 0 4px}
 #mjm-ecosystem .mjm-map-rail::before{content:"";position:absolute;left:6%;right:6%;top:52px;height:1px;background:var(--mjm-line)}
 #mjm-ecosystem .mjm-node{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:9px;border:0;background:transparent;color:inherit;cursor:pointer;padding:4px 2px;text-align:center}
 #mjm-ecosystem .mjm-node svg{display:block;overflow:visible}
@@ -264,7 +262,7 @@
         <div class="mjm-pf-out">
           <p class="mjm-pf-summary" id="mjm-pf-summary" aria-live="polite"></p>
           <ol class="mjm-pf-route" id="mjm-pf-route"></ol>
-          <noscript><p class="mjm-pf-alt">The route picker needs JavaScript. The five pathways below link to the same work by type.</p></noscript>
+          <noscript><p class="mjm-pf-alt">The route picker needs JavaScript. The six pathways below link to the same work by type.</p></noscript>
           <p class="mjm-pf-alt">Prefer to browse by type? <a href="#mjm-pathways">Choose a pathway</a> or <a href="#mjm-archive">search the ecosystem</a>.</p>
         </div>
       </div>
@@ -317,7 +315,7 @@
   <section class="mjm-section mjm-section-alt" id="mjm-pathways">
     <div class="mjm-shell">
       <div class="mjm-section-head">
-        <h2>Five ways into the <span>work.</span></h2>
+        <h2>Six ways into the <span>work.</span></h2>
         <p>Each pathway has its own focused hub. Together, they show how research questions move into public scholarship, professional learning, and district practice.</p>
       </div>
       <div class="mjm-paths">
@@ -345,8 +343,14 @@
           <p>Enter simulations, inquiry games, and interactive tools that make media ecology, source judgment, and pedagogical friction playable.</p>
           <span class="mjm-path-foot"><span>Open games hub</span><span aria-hidden="true">↗</span></span>
         </a>
+        <a class="mjm-path" style="--path-color:var(--mjm-green)" href="https://minerclass.github.io/emerging-tech-hub/" target="_blank" rel="noopener">
+          <span class="mjm-path-number">05 / Technology</span>
+          <h3>Emerging technology</h3>
+          <p>Follow AI models, cybersecurity incidents, and the hardware underneath them, with the date each collection was last checked.</p>
+          <span class="mjm-path-foot"><span>Open technology hub</span><span aria-hidden="true">↗</span></span>
+        </a>
         <a class="mjm-path" style="--path-color:var(--mjm-rust)" href="https://micahminer.com/consulting/" target="_blank" rel="noopener">
-          <span class="mjm-path-number">05 / Practice</span>
+          <span class="mjm-path-number">06 / Practice</span>
           <h3>Leadership and consulting</h3>
           <p>See how the ideas translate into AI strategy, governance, professional learning, technology leadership, and organizational practice.</p>
           <span class="mjm-path-foot"><span>Explore consulting</span><span aria-hidden="true">↗</span></span>
@@ -379,7 +383,7 @@
         <p>Search the current GitHub Pages portfolio, micahminer.com pathways, and public research-to-practice writing. Specialized hubs remain the best way to follow each strand as a coherent journey.</p>
       </div>
       <div class="mjm-archive-stats" aria-label="Archive coverage">
-        <span class="mjm-archive-stat">58 featured GitHub Pages sites</span>
+        <span class="mjm-archive-stat">61 featured GitHub Pages sites</span>
         <span class="mjm-archive-stat">19 micahminer.com entries</span>
       </div>
       <div class="mjm-map" id="mjm-map">
@@ -396,6 +400,7 @@
         <button class="mjm-filter" type="button" data-filter="writing" aria-pressed="false">Writing</button>
         <button class="mjm-filter" type="button" data-filter="presentations" aria-pressed="false">Presentations</button>
         <button class="mjm-filter" type="button" data-filter="games" aria-pressed="false">Games</button>
+        <button class="mjm-filter" type="button" data-filter="tech" aria-pressed="false">Technology</button>
         <button class="mjm-filter" type="button" data-filter="leadership" aria-pressed="false">Leadership</button>
         <button class="mjm-filter" type="button" data-filter="main" aria-pressed="false">Entry points</button>
         <input class="mjm-search" id="mjm-search" type="search" placeholder="Search sites, essays, games, and projects" aria-label="Search the public ecosystem">
@@ -456,6 +461,7 @@
     writing:'var(--mjm-teal)',
     presentations:'var(--mjm-violet)',
     games:'var(--mjm-blue)',
+    tech:'var(--mjm-green)',
     leadership:'var(--mjm-rust)',
     main:'var(--mjm-rose)'
   };
@@ -464,6 +470,7 @@
     writing:'Writing',
     presentations:'Presentations',
     games:'Games and interactives',
+    tech:'Emerging technology',
     leadership:'Leadership',
     main:'Entry point'
   };
@@ -509,9 +516,6 @@
     githubProject('presentations','pd365-friction-audit','The Friction Audit','Materials for the three-hour PD365 workshop What Your Phone Policy Cannot Do (October 27, 2026): a deck preview, a policy-to-practice crosswalk, and an annotated Illinois resource set on Public Act 104-0657.','Online workshop'),
 
     githubProject('games','games-hub','Learning games hub','Canonical index of interactive learning games, simulations, and inquiry labs.','Games hub'),
-    githubProject('games','ai-systems-atlas','AI Systems Atlas','Company timelines and a year-by-year machine map for NVIDIA, OpenAI, Anthropic, Google, Google DeepMind, X, and xAI, with every link dated to a company announcement, plus labeled chip schematics through Trainium, prompt paths, and a local LLM memory lab.','Interactive learning experience'),
-    githubProject('games','labs-on-silicon','The Stack','One-screen sketch of who stands on whose chips: NVIDIA, OpenAI, Anthropic, Google DeepMind, and xAI with X, drawn from the product a person uses down to the chip. The short companion to the AI Systems Atlas, which carries the fuller, dated map.','One-screen companion'),
-    githubProject('games','raspberry-pi-generations','Raspberry Pi Generations','Board schematics, data paths, and a 3D model that trace Raspberry Pi from the 2012 Model B to Pi 5, with a 25-board model set and a guide to what each kind of Pi is used for. The small local machine beside the AI Systems Atlas.','Interactive learning experience'),
     githubProject('games','orality_game','Keeper of the Word','Media ecology game about the shifting sensorium across technologies of the word.','Interactive game'),
     githubProject('games','echoes','Echoes','First-person walk from a grove to a generated landscape through five media environments, each asking for a different kind of physical work. Pairs with Keeper of the Word.','3D walk'),
     githubProject('games','friction-game','Friction Lab','Simulation for calibrating productive challenge without raising exclusionary barriers.','Interactive simulation'),
@@ -524,6 +528,13 @@
     githubProject('games','load-bearing','Load-Bearing','Flagship visual simulation of unproductive success, process evidence, and the difference between an artifact and learning.','Interactive simulation'),
     githubProject('games','algorithmic-stream','Algorithmic Stream','Flowing-river simulation for lateral reading, source audits, and tertiary algorithmicity.','Interactive simulation'),
     githubProject('games','screen-practice-compass','Screen Practice Compass','Companion experience for asking what cognitive practice a screen activity develops.','Interactive tool'),
+
+    githubProject('tech','emerging-tech-hub','Emerging Technology Hub','Index of AI model references, cybersecurity incident collections, and hardware explainers for school and district leaders.','Technology hub'),
+    githubProject('tech','ai-systems-atlas','AI Systems Atlas','Company timelines and a year-by-year machine map for NVIDIA, OpenAI, Anthropic, Google, Google DeepMind, X, and xAI, with every link dated to a company announcement, plus labeled chip schematics through Trainium, prompt paths, and a local LLM memory lab.','Interactive learning experience'),
+    githubProject('tech','labs-on-silicon','The Stack','One-screen sketch of who stands on whose chips: NVIDIA, OpenAI, Anthropic, Google DeepMind, and xAI with X, drawn from the product a person uses down to the chip. The short companion to the AI Systems Atlas, which carries the fuller, dated map.','One-screen companion'),
+    githubProject('tech','frontier-benchmark-atlas','Frontier Benchmark Atlas','Frontier AI model benchmarks, vendor claims against independent runs, compiled separately by several AI agent tools from one brief.','Benchmark comparison'),
+    githubProject('tech','breach-breakout-atlas','Breach and Breakout Atlas','Cyber incidents at school districts, colleges, and their vendors since January 2026, beside documented AI boundary cases. A curated collection, reviewed through November 27, 2026.','Incident dashboard','breach-breakout-atlas/harnesses/claude-code'),
+    githubProject('tech','raspberry-pi-generations','Raspberry Pi Generations','Board schematics, data paths, and a 3D model that trace Raspberry Pi from the 2012 Model B to Pi 5, with a 25-board model set and a guide to what each kind of Pi is used for. The small local machine beside the AI Systems Atlas.','Interactive learning experience'),
 
     githubProject('leadership','BPD3_Digital_hub','BPD3 digital hub','Public digital resource hub for Beach Park CCSD 3 technology and learning support.','District resource'),
     githubProject('leadership','bpd3-board-meeting-dashboard','BPD3 board meeting dashboard','Public dashboard for board communication and technology reporting.','District leadership'),
@@ -606,7 +617,7 @@
     const rail = root.querySelector('#mjm-map-rail');
     if (!rail) return;
 
-    const order = ['research', 'writing', 'presentations', 'games', 'leadership', 'main'];
+    const order = ['research', 'writing', 'presentations', 'games', 'tech', 'leadership', 'main'];
     const tally = {};
     root.querySelectorAll('.mjm-project').forEach(card => {
       tally[card.dataset.cat] = (tally[card.dataset.cat] || 0) + 1;
