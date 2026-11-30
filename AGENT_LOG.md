@@ -5,6 +5,21 @@ credentials, or tokens.
 
 ---
 
+## 2026-11-29 - Six fall blog posts added to the catalog
+
+**Changed.** `index.html` and `README.md`. Written on: mac · claude-code. At Micah's request.
+
+- Six `writing` entries for micahminer.com posts published since the Summer Research Series,
+  status "Fall 2026 essay": The Pouch and the Bypass (Aug 31), A Technoskeptic's Case for
+  E-Rate and Why I Filed on E-Rate (Sep 23), Compliant Is Not the Same as Changed (Oct 10),
+  the Fifth Circuit USAC ruling (Oct 23), and "The AI Escaped" Is Four Different Stories
+  (published Nov 30 site time).
+- Post list taken from the site's public posts feed; all six URLs returned 200.
+- Counts: 19 to 25 micahminer.com entries, 80 to 86 entries.
+- Older posts from 2023 to 2025 stay reachable through the Blog archive entry.
+
+---
+
 ## 2026-11-27 - Emerging technology pathway
 
 **Changed.** `index.html` and `README.md`. Written on: mac · claude-code. Published at Micah's instruction.
