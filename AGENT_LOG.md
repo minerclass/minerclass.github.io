@@ -17,6 +17,10 @@ credentials, or tokens.
 - Post list taken from the site's public posts feed; all six URLs returned 200.
 - Counts: 19 to 25 micahminer.com entries, 80 to 86 entries.
 - Older posts from 2023 to 2025 stay reachable through the Blog archive entry.
+- Follow-up the same day: the "New Fall 2026 public scholarship" feature now presents
+  "The AI Escaped" Is Four Different Stories instead of The Pouch and the Bypass, linking the
+  essay, the Emerging Technology Hub and the blog. The Pouch essay's catalog title gained
+  "(essay)" to tell it apart from its GitHub companion.
 
 ---
 
